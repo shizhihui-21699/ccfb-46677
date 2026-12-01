@@ -1,0 +1,24 @@
+{
+    "name": "volley/scoring-service",
+    "description": "FIVB 2025-2028 rules engine for live volleyball match recording",
+    "type": "project",
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Volley\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Volley\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

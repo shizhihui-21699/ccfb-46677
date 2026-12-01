@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# PHPUnit
+/.phpunit.cache/
+/data/*.json
+/data/*.lock
+/vendor/
